@@ -13,7 +13,8 @@ def main():
         raise ValueError('No hay archivos JSON en catalogos.')
     entries = []
     for path in files:
-        raw = path.read_bytes()
+        # Normalizar CRLF a LF para coincidir con los bytes publicados por Git.
+        raw = path.read_bytes().replace(b'\r\n', b'\n')
         data = json.loads(raw.decode('utf-8-sig'))
         records = data if isinstance(data, list) else data.get('downloads') if isinstance(data, dict) else None
         if not isinstance(records, list) or not all(isinstance(r, dict) for r in records):

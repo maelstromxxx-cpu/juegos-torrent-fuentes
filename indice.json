@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T03:29:27+00:00",
+  "actualizado": "2026-12-09T04:11:31+00:00",
   "catalogos": [
     {
       "archivo": "catalogos/dodi.json",
@@ -29,8 +29,8 @@
     {
       "archivo": "catalogos/rohankar.json",
       "registros": 326,
-      "bytes": 94671,
-      "sha256": "460bbc50737f61da7faf3a60e7f656830282bea6ea1b322499aad8308318743e"
+      "bytes": 91733,
+      "sha256": "c46317044d9940e5568d8f983f9cc9b110314ddab88c01af4a5cde76f21598ac"
     },
     {
       "archivo": "catalogos/xatab.json",
