@@ -1,24 +1,24 @@
 {
   "version": 1,
-  "actualizado": "2026-12-09T04:11:31+00:00",
+  "actualizado": "2026-12-14T05:55:44+00:00",
   "catalogos": [
     {
       "archivo": "catalogos/dodi.json",
-      "registros": 3088,
-      "bytes": 3770712,
-      "sha256": "a5b490aa4a42ae29f103beef0e4e0f62525e5218f272fd675c43155b05052fbf"
+      "registros": 3091,
+      "bytes": 3775081,
+      "sha256": "6fcfcd23f5091fa1264cb80c1f1ab577025c0c050da12748c7268354d7453eab"
     },
     {
       "archivo": "catalogos/fitgirl.json",
-      "registros": 7373,
-      "bytes": 18820108,
-      "sha256": "b69ba911f81c4faa33857e5b88656fb746c9d81c8ce651dff2fa6f8a7c33692a"
+      "registros": 7409,
+      "bytes": 18970926,
+      "sha256": "c545bcd275a93d70cacb3925645530dd924ff067bdf6b6bc6a0b0df740c12808"
     },
     {
       "archivo": "catalogos/gog.json",
-      "registros": 7704,
-      "bytes": 3145240,
-      "sha256": "5d83f2dd4d7c8bf72393bba75fad86abf3e4f886c23c819a87d2dcc7826acb79"
+      "registros": 7712,
+      "bytes": 3149778,
+      "sha256": "1759b93c973ae607750fc3017ef4433c25e17703bf83bcee429eabac77b4b27d"
     },
     {
       "archivo": "catalogos/kaoskrew.json",
@@ -34,9 +34,9 @@
     },
     {
       "archivo": "catalogos/xatab.json",
-      "registros": 11303,
-      "bytes": 4713247,
-      "sha256": "945627b3f71646304fb5c2b368ef5267a7d8462ea00236dd5eb484a24df3efcc"
+      "registros": 11335,
+      "bytes": 4865758,
+      "sha256": "5c595df38387a1532d10d0d1cbe1bcf62a82d10c94a2c6c461e23bab8a2ade0c"
     }
   ]
 }
